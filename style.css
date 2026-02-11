@@ -1,0 +1,115 @@
+/* .inter-<uniquifier> {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+color: white;
+font-weight: 400;
+font-size: 14px;
+font-family: "Inter", sans-serif;
+background-color: hsl(0, 0%, 8%);
+}
+
+.main-container{
+  width: 22vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: hsl(0, 0%, 12%);
+  border-radius: 30px; 
+  padding: 10px;
+
+}
+h3{
+  font-weight: 900;
+}
+
+p{
+  color: hsl(75, 94%, 57%);
+  font-family: "Inter", sans-serif;
+  font-weight: bold;
+  padding-top: 20px;
+
+}
+
+.profile-sec{
+   display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 25px;
+  }
+
+.roundpic{
+  width: 100px;
+  border-radius: 49%;
+
+}
+.second-sec{
+  display: flex;
+  flex-direction: column;
+  color: white;
+  text-align: center;
+}
+.second-sec p{
+  padding-bottom: 20px;
+}
+
+.dog{
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.goat{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: white;
+}
+.goat button{
+ color: white;
+ border: none;
+ padding: 10px;
+ border-radius: 15px;
+ cursor: pointer;
+ background-color: hsl(0, 0%, 20%);
+
+}
+.goat button:hover{
+  background:hsl(75, 94%, 57%);
+  color: black;
+}
+
+.goat button a:hover{
+  color: black;
+}
+a{
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+}
+
+@media(max-width:600px){
+  main{width: 75vw;}
+}
+@media(min-width:601px) and (max-width:1050px){
+  main{
+    width: 35vw;
+  }}
